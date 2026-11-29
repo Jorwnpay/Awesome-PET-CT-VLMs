@@ -4,7 +4,7 @@ A curated collection of PET/CT vision-language models, datasets, benchmarks, and
 
 收集 PET/CT 视觉语言模型的论文、数据集、模型与开源代码，持续跟踪最新进展及资源发布状态。
 
-Resource status checked: **2026-11-22**. Papers are grouped by task, with newer publication years first within each group. This is a growing collection rather than an exhaustive survey.
+Resource status checked: **2026-11-29**. Papers are grouped by task, with newer publication years first within each group. This is a growing collection rather than an exhaustive survey.
 
 ## Contents
 
@@ -131,6 +131,7 @@ These broader 3D medical imaging resources include CT encoders, alignment method
 | Year / publication | Resource | Focus | Official resources |
 | --- | --- | --- | --- |
 | 2026 / Nature | **Merlin** | Abdominal 3D CT foundation model with report/EHR supervision; retrieval, classification, and reporting. | [Paper](https://www.nature.com/articles/s41586-026-10181-8), [code and model instructions](https://github.com/StanfordMIMI/Merlin). |
+| 2026 / arXiv preprint | **NV-Reason-CT** | Native 3D chest/abdominal CT reporting, VQA, and interactive reasoning; a Primus 3D ViT feeds Qwen3.5-4B with spatially indexed visual tokens. SFT and GRPO use approximately 550,000 instruction examples from 70,111 unique CT inputs, combining expert annotations and report-grounded synthetic reasoning. CT-only training/evaluation; PET/CT adaptation is not established. | [Paper](https://arxiv.org/abs/2609.27511), [inference/SFT/GRPO code](https://github.com/NVIDIA-Medtech/NV-Reason-CT), and [model/processor/checkpoint](https://huggingface.co/nvidia/NV-Reason-CT) available under the stated OpenMDW-1.1 model terms. Example training records are schema samples; the full curated instruction corpus and internal NIH image/report cohort are not included in the verified model/code release. |
 | 2024 / arXiv | **M3D / M3D-LaMed** | 3D medical image-text pretraining and instruction tuning; retrieval, reporting, VQA, and localization/segmentation tasks. | [Paper](https://arxiv.org/abs/2404.00578), [code and released-model links](https://github.com/BAAI-DCAI/M3D). |
 | 2024 / arXiv | **CT-CLIP / CT-CHAT / CT-RATE** | Chest CT-report alignment and conversational modeling with volumetric inputs. | [Paper](https://arxiv.org/abs/2403.17834), [CT-CLIP](https://github.com/ibrahimethemhamamci/CT-CLIP), [CT-CHAT](https://github.com/ibrahimethemhamamci/CT-CHAT), [CT-RATE data and access terms](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE). |
 
